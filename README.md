@@ -10,13 +10,13 @@ Wersja **5.0 RC1** rozwija projekt w kierunku kompletnej aplikacji webowej dzia�
 
 ## Pobierz Inwestora 5.0
 
-Najnowsze wydanie Linux to **[Inwestor 5.0 RC1.3](https://github.com/sapcio2/Inwestor/releases/tag/v5.0-rc1.3-linux)**. Zawiera AppImage (wersja przenośna) oraz pakiet DEB (Debian / Ubuntu).
+Najnowsze wydanie Linux to **[Inwestor 5.0 RC1.3](https://github.com/sapcio2/Inwestor/releases/tag/v5.0-rc1.3-linux)**. Zawiera AppImage, pakiet DEB (Debian / Ubuntu) oraz osobne archiwum Linux Portable.
 
 | Platforma | Wersja | Pobieranie |
 | --- | --- | --- |
 | **Linux AppImage (x86_64)** | RC1.3 | [Pobierz AppImage](https://github.com/sapcio2/Inwestor/releases/tag/v5.0-rc1.3-linux) |
 | **Linux Debian / Ubuntu (amd64)** | RC1.3, pakiet `.deb` | [Pobierz Linux DEB](https://github.com/sapcio2/Inwestor/releases/tag/v5.0-rc1.3-linux) |
-| **Linux Portable** | RC1, archiwum `.zip` | [Pobierz Linux Portable](https://github.com/sapcio2/Inwestor/releases/tag/v5.0-linux-portable-rc1) |
+| **Linux Portable** | RC1.3, archiwum `.zip` | [Pobierz Linux Portable](https://github.com/sapcio2/Inwestor/releases/download/v5.0-rc1.3-linux/Inwestor-5.0-RC1.3-Linux-Portable.zip) · [SHA256](https://github.com/sapcio2/Inwestor/releases/download/v5.0-rc1.3-linux/Inwestor-5.0-RC1.3-Linux-Portable.zip.sha256) |
 | **Windows Standard (x64)** | Preview, archiwum `.zip` | [Pobierz Windows Standard](https://github.com/sapcio2/Inwestor/releases/tag/v5.0-win1.9d-preview) |
 | **Windows USB (x64)** | Preview, archiwum `.zip` | [Pobierz Windows USB](https://github.com/sapcio2/Inwestor/releases/tag/v5.0-win1.9d-preview) |
 
@@ -149,7 +149,7 @@ Najprostszą metodą instalacji jest pobranie aktualnego pakietu DEB z [wydania 
 sudo apt install ./Inwestor-5.0-RC1.3-linux-amd64.deb
 ```
 
-Dla systemów, na których wygodniejsza jest wersja przenośna, dostępny jest również AppImage.
+Dla systemów, na których wygodniejsza jest wersja przenośna, dostępny jest również AppImage. Osobny pakiet **Linux Portable** można pobrać jako [archiwum ZIP RC1.3](https://github.com/sapcio2/Inwestor/releases/download/v5.0-rc1.3-linux/Inwestor-5.0-RC1.3-Linux-Portable.zip). Po rozpakowaniu uruchom `start.sh` lub `Uruchom_Inwestor.sh` zgodnie z instrukcją w archiwum.
 
 Pakiet instaluje aplikację w `/opt/inwestor/AppDir` oraz usługę systemd `inwestor-backend.service`.
 
@@ -184,6 +184,18 @@ Weryfikacja:
 
 ```bash
 sha256sum Inwestor-5.0-RC1.3-linux-x86_64.AppImage
+```
+
+### Linux Portable (x86_64)
+- **Plik:** `Inwestor-5.0-RC1.3-Linux-Portable.zip`
+- **SHA256:** `db7cd9940975b510202c9c18c294b56a6d87924925e09642fdad077ee5354ed3`
+- **Pobieranie:** [archiwum ZIP](https://github.com/sapcio2/Inwestor/releases/download/v5.0-rc1.3-linux/Inwestor-5.0-RC1.3-Linux-Portable.zip)
+- **Suma kontrolna:** [plik SHA256](https://github.com/sapcio2/Inwestor/releases/download/v5.0-rc1.3-linux/Inwestor-5.0-RC1.3-Linux-Portable.zip.sha256)
+
+Weryfikacja po pobraniu:
+
+```bash
+sha256sum -c Inwestor-5.0-RC1.3-Linux-Portable.zip.sha256
 ```
 
 ## Dane aplikacji
