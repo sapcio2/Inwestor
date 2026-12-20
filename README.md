@@ -5,16 +5,17 @@
 Wersja **5.0 RC1** rozwija projekt w kierunku kompletnej aplikacji webowej działającej na własnym serwerze. Łączy portfel, dane rynkowe, analizę fundamentalną i techniczną, wyceny, raporty, automatyzację oraz integrację z Home Assistant.
 
 > **Status:** Release Candidate
-> **Platformy:** Debian Linux (DEB), Linux Portable, Windows Standard i Windows USB
+> **Platformy:** Linux AppImage, Debian / Ubuntu (DEB), Linux Portable, Windows Standard i Windows USB
 > **Wydania:** [Pobierz instalatory](https://github.com/sapcio2/Inwestor/releases)
 
 ## Pobierz Inwestora 5.0
 
-Gotowe pakiety znajdują się w sekcji **[Releases — pobierz Inwestora 5.0](https://github.com/sapcio2/Inwestor/releases)**.
+Najnowsze wydanie Linux to **[Inwestor 5.0 RC1.3](https://github.com/sapcio2/Inwestor/releases/tag/v5.0-rc1.3-linux)**. Zawiera AppImage (wersja przenośna) oraz pakiet DEB (Debian / Ubuntu).
 
 | Platforma | Wersja | Pobieranie |
 | --- | --- | --- |
-| **Linux Debian / Ubuntu (amd64)** | RC1.2, pakiet `.deb` | [Pobierz Linux DEB](https://github.com/sapcio2/Inwestor/releases/tag/v5.0-rc1.2) |
+| **Linux AppImage (x86_64)** | RC1.3 | [Pobierz AppImage](https://github.com/sapcio2/Inwestor/releases/tag/v5.0-rc1.3-linux) |
+| **Linux Debian / Ubuntu (amd64)** | RC1.3, pakiet `.deb` | [Pobierz Linux DEB](https://github.com/sapcio2/Inwestor/releases/tag/v5.0-rc1.3-linux) |
 | **Linux Portable** | RC1, archiwum `.zip` | [Pobierz Linux Portable](https://github.com/sapcio2/Inwestor/releases/tag/v5.0-linux-portable-rc1) |
 | **Windows Standard (x64)** | Preview, archiwum `.zip` | [Pobierz Windows Standard](https://github.com/sapcio2/Inwestor/releases/tag/v5.0-win1.9d-preview) |
 | **Windows USB (x64)** | Preview, archiwum `.zip` | [Pobierz Windows USB](https://github.com/sapcio2/Inwestor/releases/tag/v5.0-win1.9d-preview) |
@@ -140,13 +141,15 @@ Integracja z Home Assistant obejmuje m.in. bezpieczny dostęp przez API token, m
 ### Wielu użytkowników
 Wersja 5.0 posiada system użytkowników i mechanizmy izolacji prywatnych danych pomiędzy kontami, w tym logowanie, administratora, zarządzanie użytkownikami, sesje, API tokeny oraz prywatne Watchlisty i dane użytkownika.
 
-## Instalacja na Debianie
+## Instalacja na Debianie / Ubuntu
 
-Najprostszą metodą instalacji jest gotowy pakiet `.deb` dostępny w sekcji **Releases** projektu.
+Najprostszą metodą instalacji jest pobranie aktualnego pakietu DEB z [wydania Inwestor 5.0 RC1.3](https://github.com/sapcio2/Inwestor/releases/tag/v5.0-rc1.3-linux), a następnie uruchomienie w katalogu pobranego pliku:
 
 ```bash
-sudo apt install ./Inwestor_5_5.0_RC1_amd64.deb
+sudo apt install ./Inwestor-5.0-RC1.3-linux-amd64.deb
 ```
+
+Dla systemów, na których wygodniejsza jest wersja przenośna, dostępny jest również AppImage.
 
 Pakiet instaluje aplikację w `/opt/inwestor/AppDir` oraz usługę systemd `inwestor-backend.service`.
 
@@ -156,23 +159,31 @@ Stan usługi:
 systemctl status inwestor-backend.service
 ```
 
-## Pakiet 5.0 RC1
+## Pakiety Linux — Inwestor 5.0 RC1.3
 
-- **Plik:** `Inwestor_5_5.0_RC1_amd64.deb`
+Pliki instalacyjne są publikowane w [wydaniu RC1.3](https://github.com/sapcio2/Inwestor/releases/tag/v5.0-rc1.3-linux).
+
+### Debian / Ubuntu (amd64)
+- **Plik:** `Inwestor-5.0-RC1.3-linux-amd64.deb`
 - **Package:** `inwestor`
-- **Version:** `5.0.rc1`
+- **Version pakietu:** `5.0.rc1`
 - **Architecture:** `amd64`
-
-SHA256:
-
-```text
-0339cf054f1fe234f860c68386ba0855842c7205fb4efa75555717a8691c0a3c
-```
+- **SHA256:** `07a230cc75c04b4fda86431968e24e3290f94b9f69e2bd8ae1be834f03352b2f`
 
 Weryfikacja:
 
 ```bash
-sha256sum Inwestor_5_5.0_RC1_amd64.deb
+sha256sum Inwestor-5.0-RC1.3-linux-amd64.deb
+```
+
+### Linux AppImage (x86_64)
+- **Plik:** `Inwestor-5.0-RC1.3-linux-x86_64.AppImage`
+- **SHA256:** `a3ddf4f56c1715255a1c973a5ea484410d2a586bf3acdc4686b71ee5f0ce5436`
+
+Weryfikacja:
+
+```bash
+sha256sum Inwestor-5.0-RC1.3-linux-x86_64.AppImage
 ```
 
 ## Dane aplikacji
@@ -189,7 +200,7 @@ Nigdy nie publikuj takich danych w zgłoszeniach GitHub ani w commitach.
 
 ## Wersja RC
 
-**5.0 RC1 jest wersją Release Candidate.**
+**5.0 RC1.3 jest wydaniem z linii Release Candidate.**
 
 Projekt jest aktywnie rozwijany. Przed użyciem nowej wersji na danych produkcyjnych zalecane jest posiadanie aktualnej kopii zapasowej.
 
