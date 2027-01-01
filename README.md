@@ -22,6 +22,22 @@ Najnowsze wydanie Linux to **[Inwestor 5.0 RC1.5](https://github.com/sapcio2/Inw
 
 > Wydania mają status RC lub Preview. Przed instalacją lub aktualizacją na danych produkcyjnych wykonaj kopię zapasową.
 
+## Financial Manager — XTB
+
+Bezpłatna aplikacja uzupełniająca Inwestor 5.0, umożliwiająca monitorowanie kapitału, majątku oraz wyników inwestycyjnych na rachunkach XTB.
+
+- Obsługa rachunków PLN, USD, EUR, IKE i OKI.
+- Rejestr wpłat, wypłat i transferów.
+- Automatyczna integracja z API Inwestora.
+- Historia majątku i wykresy.
+- Automatyczne kopie zapasowe.
+- Licencja GNU GPL v3.
+
+Aplikacja działa lokalnie w przeglądarce. Instalator Linux został przetestowany na Debianie 13. Wymaga działającego backendu Inwestora i tokenu API.
+
+- [Kod źródłowy i dokumentacja](https://github.com/sapcio2/Financial-Manager-XTB)
+- [Pobierz Financial Manager — XTB](https://github.com/sapcio2/Financial-Manager-XTB/releases/latest)
+
 ## ☕ Wesprzyj rozwój Inwestora 5.0
 
 Dotychczasowe wydania Inwestora 5.0 zostały udostępnione na warunkach **GNU GPLv3**. Prawa przyznane odbiorcom tych wydań pozostają w mocy.
